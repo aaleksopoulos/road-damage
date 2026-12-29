@@ -50,7 +50,7 @@ The curves and all the settings are in `runs/detect/yolo8s/`.
 ## Known problems
 
 - **It never saw an undamaged road.** About 14,600 images without any of the four damages were dropped when the data was split. On good roads it may give more false alarms than the numbers suggest.
-- **The split may be too easy.** For 67% of the validation images, the image with the previous or next number is in the training set. If those show the same spot, both columns above are too high. I have not checked how often that happens.
+- **The split is a bit too easy.** About a third of the test images (35%, Norway not checked) show a place that is also in the training set. The effect on the score looks small: an estimated 0.03 of mAP50.
 - **Small damage is hard at 320 px.** One box in ten has a side shorter than 8 pixels at that size.
 - **One training run.** Nothing was tuned or compared.
 
@@ -92,7 +92,7 @@ yolo detect val model=runs/detect/yolo8s/weights/best.pt data=data.yaml split=te
 ## Next
 
 1. Turn detections into something a maintenance team can use: a list of damage per 500 m, on a map.
-2. Train again at 640 px, with the undamaged images included and neighbouring images kept in the same set.
+2. Train again at 640 px, with the undamaged images checked and included.
 3. Follow the same damage over time. In maintenance, a small crack that grows fast can be more urgent than a large one that does not.
 
 ## How it was made
