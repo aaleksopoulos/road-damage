@@ -79,7 +79,7 @@ To repeat the whole work, download RDD2022 into `dataset/RDD2022/RDD2022_all_cou
 | `2.split_dataset.py` | makes the three sets. **It deletes `yolo_dataset` and splits again at random** |
 | `3.show_random_images_from_dataset.py` | shows a random test image with its labels |
 | `4.train_yolo_model.py` | trains the model |
-| `5.inference.py` | runs it on one photo |
+| `5.inference.py` | runs it on given photo or video file |
 
 A new split will differ from mine. `yolo_dataset.csv` lists which image went to which set. With those sets in place, this gives the test column:
 
