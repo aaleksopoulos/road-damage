@@ -1,0 +1,5 @@
+names: [0, 1, 2, 3]
+nc: 4
+test: yolo_dataset\test
+train: yolo_dataset\train
+val: yolo_dataset\valid

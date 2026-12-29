@@ -1,0 +1,12 @@
+# data, too big for the repo
+dataset/
+yolo_dataset/
+temp/
+
+# downloaded or made again by the scripts
+yolov8s.pt
+runs/detect/val*/
+
+venv/
+.venv/
+__pycache__/

@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+pandas
+tqdm
+beautifulsoup4
+lxml
+yolosplitter==0.4.9
