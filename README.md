@@ -59,9 +59,14 @@ The curves and all the settings are in `runs/detect/yolo8s/`.
 ```
 pip install -r requirements.txt
 python 5.inference.py
+python 5.inference.py -f road.mp4
+python 5.inference.py -f road.mp4 -d results -o
 ```
 
-This opens `inference_images/img2.png` with the damage marked on it. Put your own photo in its place to try another one.
+-f is the photo or video. Without it, the script runs on img2.png and marks it.
+-d is the output folder, inference_output by default. road.mp4 is saved there as road_output.mp4, and photos are saved there too.
+-o runs without a window, as in your main.py.
+To stop early, press q, or Ctrl+C when there is no window. The part already processed is saved.
 
 To repeat the whole work, download RDD2022 into `dataset/RDD2022/RDD2022_all_countries/` and run the scripts in order:
 
