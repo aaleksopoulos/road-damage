@@ -63,10 +63,13 @@ python 5.inference.py -f road.mp4
 python 5.inference.py -f road.mp4 -d results -o
 ```
 
--f is the photo or video. Without it, the script runs on img2.png and marks it.
--d is the output folder, inference_output by default. road.mp4 is saved there as road_output.mp4, and photos are saved there too.
--o runs without a window, as in your main.py.
-To stop early, press q, or Ctrl+C when there is no window. The part already processed is saved.
+| Option | What it does |
+|---|---|
+| `-f` | photo or video to process. Default: `inference_images/img2.png` |
+| `-d` | output folder. Default: `inference_output` |
+| `-o` | run without a window, for a computer with no screen |
+
+The result is saved as `<name>_output.mp4` or `.jpg`. To stop a video early, press `q`, or Ctrl+C when there is no window. The part already processed is saved.
 
 To repeat the whole work, download RDD2022 into `dataset/RDD2022/RDD2022_all_countries/` and run the scripts in order:
 
@@ -88,9 +91,8 @@ yolo detect val model=runs/detect/yolo8s/weights/best.pt data=data.yaml split=te
 
 ## Next
 
-1. Turn detections into something a maintenance team can use: a list of damage per 500 m, on a map. My [lane marking project](https://github.com/aaleksopoulos/road-marking-condition) already does this for road markings.
-2. Train again at 640 px, with the undamaged images included and neighbouring images kept in the same set.
-3. Follow the same damage over time. In maintenance, a small crack that grows fast can be more urgent than a large one that does not.
+1. Train again at 640 px, with the undamaged images included and neighbouring images kept in the same set.
+2. Follow the same damage over time. In maintenance, a small crack that grows fast can be more urgent than a large one that does not.
 
 ## How it was made
 
