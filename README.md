@@ -91,8 +91,9 @@ yolo detect val model=runs/detect/yolo8s/weights/best.pt data=data.yaml split=te
 
 ## Next
 
-1. Train again at 640 px, with the undamaged images included and neighbouring images kept in the same set.
-2. Follow the same damage over time. In maintenance, a small crack that grows fast can be more urgent than a large one that does not.
+1. Turn detections into something a maintenance team can use: a list of damage per 500 m, on a map.
+2. Train again at 640 px, with the undamaged images included and neighbouring images kept in the same set.
+3. Follow the same damage over time. In maintenance, a small crack that grows fast can be more urgent than a large one that does not.
 
 ## How it was made
 
